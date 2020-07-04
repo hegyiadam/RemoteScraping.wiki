@@ -1,7 +1,7 @@
 # Requirements
-Logging is essential for server applications. Remote scraping has multiple parts which runs as services. That is why they should provide logging information.
+Logging is essential for server applications. Remote scraping has multiple components which run as services. These services provide logging information.
 Following features should be provided by the logging part:
-* Debug: simple information but only if the logging level is debug level
+* Debug: detailed information about execution
 * Info: simple information
 * Warning: warning log for abnormal behavior
 * Error: error log for exceptions and error that prevents normal execution
