@@ -1,9 +1,9 @@
 # Requirements
 Logging is essential for server applications. Remote scraping has multiple components which run as services. These services provide logging information.
-Two levels should be supported by the logging component: 
+## Two levels should be supported by the logging component: 
 * Debug
 * Normal
-Following features should be provided by the logging component:
+## Following features should be provided by the logging component:
 * Debug: detailed information about execution (Debug level)
 * Info: simple information (Debug and Normal level)
 * Warning: warning log for abnormal behavior (Debug and Normal level)
