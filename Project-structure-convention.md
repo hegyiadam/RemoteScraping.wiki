@@ -1,3 +1,6 @@
+# Project naming convention
+\<**Solution name**\>.\<**Type** (Source/Test/Example)\>.\<**Project name**\>
+
 # Folders
 Use the following folders with the contents described:
 * Source: includes the implementation
@@ -8,9 +11,6 @@ Use the following folders with the contents described:
 * Deploy/TestResults: test results
 * Deploy/Tests: built tests
 * Deploy/<name>: built source. Do not build every source in different folders
-
-# Project naming convention
-\<**Solution name**\>.\<**Type** (Source/Test/Example)\>.\<**Project name**\>
 
 # Tips
 If possible name the project as it has to be in the project creation window.
