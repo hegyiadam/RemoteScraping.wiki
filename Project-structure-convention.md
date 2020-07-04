@@ -10,7 +10,7 @@ Use the following folders with the contents described:
 * Deploy/<name>: built source. Do not build every source in different folders
 
 # Project naming convention
-<SolutionName>.<Type:Source/Test/Example>.<Project name>
+\<SolutionName\>.\<Type:Source/Test/Example\>.\<Project name\>
 
 # Tips
 If possible name the project as it has to be in the project creation window.
