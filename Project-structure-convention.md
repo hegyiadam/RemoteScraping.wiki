@@ -5,9 +5,12 @@
 Use the following folders with the contents described:
 * Source: includes the implementation
 * Tests: includes the test projects and test setting files
-* Tests/Artifact: includes artifact files
-* Example: if there is any usage example
 * Deploy: Build result
+* Example: if there is any usage example
+
+---------
+ 
+* Tests/Artifact: includes artifact files
 * Deploy/TestResults: test results
 * Deploy/Tests: built tests
 * Deploy/<name>: built source. Do not build every source in different folders
