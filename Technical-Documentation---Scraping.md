@@ -1,0 +1,2 @@
+# Searcher functions
+* _find_tag_by_css_selectors(string)_: selects tag by it's CSS selector (basically this function wraps the [BeautifulSoup's selector function](https://www.crummy.com/software/BeautifulSoup/bs4/doc/#css-selectors))
