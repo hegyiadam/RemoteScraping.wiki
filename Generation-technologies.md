@@ -1,3 +1,3 @@
-TextTemplate
-Python converter
-NSwagStudio
+* TextTemplate
+* Python converter
+* NSwagStudio
