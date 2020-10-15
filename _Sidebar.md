@@ -7,3 +7,4 @@
 * [Logging](https://github.com/hegyiadam/RemoteScraping/wiki/Logging-policy)
 * [Visual Studio Project](https://github.com/hegyiadam/RemoteScraping/wiki/Project-structure-convention)
 * [Validation](https://github.com/hegyiadam/RemoteScraping/wiki/Project-validation)
+* [Generation](https://github.com/hegyiadam/RemoteScraping/wiki/Generation-technologies)
